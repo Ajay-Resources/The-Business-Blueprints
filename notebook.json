@@ -1,0 +1,21 @@
+{
+  "name": "The Business Blueprints",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "business",
+  "type": "knowledge-notebook",
+  "description": "Core business models, structures, and strategic frameworks",
+  "tags": [
+    "notebook",
+    "knowledge",
+    "insights",
+    "business",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
